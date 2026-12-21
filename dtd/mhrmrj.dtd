@@ -1,0 +1,35 @@
+<!-- Dictionary root -->
+<!ELEMENT r (e+)>
+<!ATTLIST r
+    id CDATA #REQUIRED
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Dictionary entry -->
+<!ELEMENT e (lg, mg)>
+
+<!-- Lemma group -->
+<!ELEMENT lg (l)>
+
+<!-- Lemma -->
+<!ELEMENT l (#PCDATA)>
+<!ATTLIST l
+    pos CDATA #REQUIRED
+    type CDATA #IMPLIED
+>
+
+<!-- Meaning group -->
+<!ELEMENT mg (tg)>
+
+<!-- Translation group -->
+<!ELEMENT tg (t+)>
+<!ATTLIST tg
+    xml:lang CDATA #REQUIRED
+>
+
+<!-- Translation -->
+<!ELEMENT t (#PCDATA)>
+<!ATTLIST t
+    pos CDATA #IMPLIED
+    type CDATA #IMPLIED
+>

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE r SYSTEM "../dtd/mhrmrj.dtd">
 <r id="mhrmrj" xml:lang="mhr">
 <e><lg><l pos="A">ава</l></lg><mg><tg xml:lang="mrj"><t pos="A">ӓвӓ</t></tg></mg></e>
 <e><lg><l pos="A">авадыме</l></lg><mg><tg xml:lang="mrj"><t pos="A">ӓвӓдӹмӹ</t></tg></mg></e>
